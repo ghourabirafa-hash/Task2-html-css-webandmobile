@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="b.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <div class="logo">
+          <span class="rose">Rosie's</span>
+          <span class="cafe">Café ☕</span>
+        </div>
+  
+        <a href="caf.html" class="back">← Back</a>
+      </header>
+      <section class="her1">
+        <span class="emoj1">🛵</span>
+        <h1>Order & Delivery</h1>
+        <p>Fill out this order form and our delivery driver will bring your order, fresh and hot, straight to your door.</p>
+      </section>
+      <section>
+      <div class="ticket-wrap">
+        <form class="ticket" action="#" method="get">
+    
+          <div class="ticket-head">
+            <span class="tag">Order Ticket</span>
+            <h2>Rosie's Café ☕</h2>
+            <span>Please fill in all required fields *</span>
+          </div>
+    
+          <fieldset>
+            <legend>👤  Your Information</legend>
+    
+            <div class="row2">
+              <div class="field">
+                <label for="nom">Full Name *</label>
+                <input type="text" id="nom" name="nom" placeholder="ex: Rania Ben Salah" required>
+              </div>
+              <div class="field">
+                <label for="tel">Phone Number *</label>
+                <input type="tel" id="tel" name="tel" placeholder="ex: 20 000 000" pattern="[0-9 ]{8,15}" required>
+              </div>
+            </div>
+          </fieldset>
+    
+          <fieldset>
+            <legend>📍 Delivery Address</legend>
+    
+            <div class="field">
+              <label for="adresse"> Address</label>
+              <input type="text" id="adresse" name="adresse" placeholder="Street, building, apartment..." required>
+            </div>
+    
+            <div class="row2">
+              <div class="field">
+                <label for="ville">City *</label>
+                <select id="ville" name="ville" required>
+                  <option value="" disabled selected>Select a city</option>
+                  <option value="tunis">Tunis</option>
+                  <option value="ariana">Ariana</option>
+                  <option value="marsa">La Marsa</option>
+                  <option value="ben-arous">Ben Arous</option>
+                  <option value="manouba">Manouba</option>
+                  <option value="autre">Autre</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="heure">Preferred Delivery Time</label>
+                <input type="time" id="heure" name="heure">
+              </div>
+            </div>
+    
+            <div class="field">
+              <label for="note-adresse"><span class="hint">Landmark / Floor / Delivery Instructions (Optional)</span></label>
+              <input type="text" id="note-adresse" name="note-adresse" placeholder="e.g. 2nd floor, next to the pharmacy">
+            </div>
+          </fieldset>
+    
+          <fieldset>
+            <legend>🍽️ Choose Your Order</legend>
+    
+            <div class="chip-grid">
+              <div class="chip">
+                <input type="checkbox" id="cat-cafe" name="categories" value="cafe">
+                <label for="cat-cafe">☕ Coffee</label>
+              </div>
+              <div class="chip">
+                <input type="checkbox" id="cat-froid" name="categories" value="froid">
+                <label for="cat-froid">🥤 Cold drinks
+                </label>
+              </div>
+              <div class="chip">
+                <input type="checkbox" id="cat-gateau" name="categories" value="gateau">
+                <label for="cat-gateau">🍰 Cakes</label>
+              </div>
+              <div class="chip">
+                <input type="checkbox" id="cat-crepe" name="categories" value="crepe">
+                <label for="cat-crepe">🥞 Crepes</label>
+              </div>
+              <div class="chip">
+                <input type="checkbox" id="cat-gaufre" name="categories" value="gaufre">
+                <label for="cat-gaufre">🧇 Waffles</label>
+              </div>
+              <div class="chip">
+                <input type="checkbox" id="cat-toast" name="categories" value="toast">
+                <label for="cat-toast">🍞 Toasts</label>
+              </div>
+              <div class="chip">
+                <input type="checkbox" id="cat-glace" name="categories" value="glace">
+                <label for="cat-glace">🍨 ice cream</label>
+              </div>
+              <div class="chip">
+                <input type="checkbox" id="cat-pat" name="categories" value="patisserie">
+                <label for="cat-pat">🥐 Pastries
+    
+    
+    
+    
+                </label>
+              </div>
+            </div>
+    
+            <div class="field" style="margin-top:16px;">
+              <label for="details">Order Details *</labe>
+              <textarea id="details" name="details" placeholder="ex: 1 Cappuccino, 1 Crêpe Nutella, 2 Cheesecake..." required></textarea>
+            </div>
+    
+            
+          </fieldset>
+    
+          <fieldset>
+            <legend>💳 Choose your payment method</legend>
+    
+            <div class="pay-grid">
+              <div class="pay">
+                <input type="radio" id="pay-especes" name="paiement" value="especes" checked>
+                <label for="pay-especes">💵 Cash on delivery</label>
+              </div>
+              <div class="pay">
+                <input type="radio" id="pay-carte" name="paiement" value="carte">
+                <label for="pay-carte">💳 Payment by card on delivery</label>
+              </div>
+            </div>
+          </fieldset>
+    
+          <div class="submit-row">
+            <button type="submit" class="confirm">Confirm Order  🛵</button>
+            <p class="submit-note">Our team will contact you to confirm your order.</p>
+          </div>
+    
+        </form>
+    
+      </div>
+      </section>
+      <footer id="contact">
+
+        <h2>Rosie's Café ☕</h2>
+    
+        <p>📍 Rue de la Liberté, Tunis, Tunisia</p>
+    
+        <p>📞 +216 20 000 000</p>
+    
+        <p>📧 rosiescafe@gmail.com</p>
+    
+        <div class="social">
+    
+            <a href="#">🌐 Website</a>
+    
+            <a href="#">📘 Facebook</a>
+    
+            <a href="#">📷 Instagram</a>
+        </div>
+
+        <p class="copy">
+            © 2026 Rosie's Café. All Rights Reserved.
+        </p>
+    
+    </footer>
+    
+</body>
+</html>
